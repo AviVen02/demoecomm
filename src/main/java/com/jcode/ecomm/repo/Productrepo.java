@@ -1,0 +1,11 @@
+package com.jcode.ecomm.repo;
+
+import com.jcode.ecomm.entity.Product;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface Productrepo extends JpaRepository<Product,Long>, JpaSpecificationExecutor<Product> {
+
+}
